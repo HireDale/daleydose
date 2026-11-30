@@ -97,7 +97,7 @@ Learn more about the Daley Dose application and its features:
 ---
 Learn more about my work:
 
-- [**HireDale.com**](https://hiredale.github.io)  
+- [**HireDale.com**](https://hiredale.com)  
   The main hub for my portfolio, technical documentation, and professional resources.
 
 - [**LinkedIn Profile**](https://www.linkedin.com/in/dalealbertgaddi/)  
