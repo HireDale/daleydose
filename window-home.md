@@ -185,4 +185,4 @@ The following table describes the three tabs available in the **Work Area**:
 - [**How to finalize and send out a prescription**](/daleydose/prescription-finalize)  
 - [**How to digitize a handwritten prescription**](/daleydose/prescription-digitize)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
