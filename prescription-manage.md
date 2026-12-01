@@ -67,4 +67,4 @@ To delete a note directly from the **Prescription** tab, follow these steps:
 ---
 - [**How to finalize and send out a prescription**](/daleydose/prescription-finalize)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
