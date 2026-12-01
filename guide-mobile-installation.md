@@ -9,17 +9,21 @@ layout: default
 
 The Daley Dose mobile companion app enables you to scan handwritten prescriptions and write digital ones on the go. This section is optional, but it offers greater flexibility for completing tasks.  
 
+## **INSTRUCTIONS**
+---
+To install the Daley Dose mobile companion app, do the following:
+
 1. Open the **App Store**.  
 
-2. Search for and select the **Daley Dose** app.  
+2. Search for and select the **Daley Dose** app option.  
 
-3. On the Daley Dose store page, select **Install**.  
+3. In the Daley Dose store page, click **Install**.  
 
 4. The app downloads and installs onto your device.  
 
-5. Once the installation is complete, select the **Open** button.  
+5. Once the installation is complete, click the **Open** button.  
 
-6. On the Login screen, enter your username and password.
+6. On the **Login** screen, enter your username and password.
     
    See the [**Sign Up and Login Guide**](/daleydose/guide-login) for more information.
 
@@ -43,3 +47,5 @@ The Daley Dose mobile companion app enables you to scan handwritten prescription
 ### Error message after installation: **"Confirm Corporate Account"**  
 - **REASON:** The application requires a final legitimacy check of your account before it starts for the first time.  
 - **SOLUTION:** Log into the Daley Dose website with a corporate account to unlock access to the application.
+
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
