@@ -48,4 +48,6 @@ The following table describes the buttons in the **Scan** window:
 ---
 - [**How to digitize a handwritten prescription**](/daleydose/prescription-digitize)
 
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
+
 <div style="height: 60px;"></div>
