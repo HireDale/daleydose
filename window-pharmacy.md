@@ -129,3 +129,4 @@ The following table describes the fields in the **Work Area**:
 ---
 - You must have a **Pharmacist** role to create prescriptions. See [**User Roles**](/daleydose/about-user-roles) for more information.  
 
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
