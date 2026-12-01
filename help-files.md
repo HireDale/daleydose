@@ -86,4 +86,4 @@ Explore core topics about the Daley Dose application and its features.
 - [**Version 1.5 Release Notes**](/daleydose/release-note-internal-1.5)
 - [**Version History**](/daleydose/release-note-version-history)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
