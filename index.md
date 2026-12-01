@@ -109,6 +109,6 @@ Learn more about my other projects, each with its own purpose, content, and docu
 
 [![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
 
-[![DaleyFix Banner](/assets/images/hiredale-daley-fix-banner.png)](https://hiredale.com/daleyfix)
+[![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
 
 <div style="height: 60px;"></div>
