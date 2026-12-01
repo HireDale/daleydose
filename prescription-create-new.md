@@ -80,4 +80,4 @@ To create a new prescription, do the following:
 - [**How to digitize a handwritten prescription**](/daleydose/prescription-digitize)
 - [**How to finalize and send out a prescription**](/daleydose/prescription-finalize)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
