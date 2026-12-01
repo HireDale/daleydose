@@ -6,6 +6,7 @@ layout: default
 
 # **DALEY DOSE INSTALLATION GUIDE**
 ---
+The Daley Dose desktop app enables you to scan handwritten prescriptions and write digital ones from your computer.
 
 ## **INSTRUCTIONS**
 ---
