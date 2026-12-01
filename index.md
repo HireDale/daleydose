@@ -103,6 +103,12 @@ Learn more about my work:
 - [**LinkedIn Profile**](https://www.linkedin.com/in/dalealbertgaddi/)  
   My professional profile, including work experience, qualifications, and career background.
 
+## **SEE ALSO**
+---
+Learn more about my other projects, each with its own purpose, content, and documentation:
+
 [![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
+
+[![DaleyFix Banner](/assets/images/hiredale-daley-fix-banner.png)](https://hiredale.com/daleyfix)
 
 <div style="height: 60px;"></div>
