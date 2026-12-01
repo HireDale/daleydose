@@ -105,7 +105,7 @@ Learn more about my work:
 
 ## **SEE ALSO**
 ---
-Learn more about my other projects, each with its own purpose, content, and documentation:
+Learn more about my other projects:
 
 [![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
 
