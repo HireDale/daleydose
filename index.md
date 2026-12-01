@@ -110,5 +110,3 @@ Learn more about my other projects:
 [![HireDale Banner](/assets/images/hiredale-banner.png)](https://hiredale.com)
 
 [![DaleyFix Banner](/assets/images/hiredale-daleyfix-banner.png)](https://hiredale.com/daleyfix)
-
-<div style="height: 60px;"></div>
