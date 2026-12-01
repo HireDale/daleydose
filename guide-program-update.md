@@ -6,6 +6,7 @@ layout: default
 
 # **DALEY DOSE UPDATE GUIDE**
 ---
+To use most of the Daley Dose application's features, you must have the latest version installed. This ensures that prescriptions, medications, and other information provided by the application reflect the latest data saved in the database.
 
 ## **INSTRUCTIONS**
 ---
