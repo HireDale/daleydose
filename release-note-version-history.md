@@ -341,4 +341,4 @@ The following bugs and issues were addressed in version 1.1 of the Daley Dose ap
 - [**Version 1.5 Release Notes**](/daleydose/release-note-internal-1.5)
 - [**Access the Help Files**](/daleydose/help-files)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
