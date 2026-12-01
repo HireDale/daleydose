@@ -66,4 +66,4 @@ To add an alternative option to a medication entry in the current prescription, 
 - [**How to add medications to a prescription**](/daleydose/prescription-add-meds)
 - [**How to delete medications from a prescription**](/daleydose/prescription-delete-meds)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
