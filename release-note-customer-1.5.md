@@ -55,3 +55,5 @@ Note that the latest Daley Dose application requires an active subscription. Vis
 ---
 - [**Access the Help Files**](/daleydose/help-files)
 - [**Version History**](/daleydose/release-note-version-history)
+
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
