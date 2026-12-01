@@ -55,4 +55,4 @@ The Daley Dose application offers a wide variety of features for doctors and pha
 - [**About Prescription Restrictions**](/daleydose/about-prescription-restrictions)
 - [**How to set up accounts and log into Daley Dose**](/daleydose/guide-login)
 
-<div style="height: 60px;"></div>
+[![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
