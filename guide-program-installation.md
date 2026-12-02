@@ -49,7 +49,7 @@ To install the Daley Dose application, do the following:
 ## **PROBLEMS ENCOUNTERED**
 ---
 
-### ERROR MESSAGE BEFORE INSTALLATION: CORRUPTED INSTALLER
+### ERROR MESSAGE BEFORE INSTALLATION: **CORRUPTED INSTALLER**
 
 **REASON**  
 The installer you acquired encountered problems during the download process.
@@ -59,7 +59,7 @@ Download the Daley Dose installer again from the official website sources.
 
 ---
 
-### ERROR MESSAGE AFTER INSTALLATION: CONFIRM CORPORATE ACCOUNT
+### ERROR MESSAGE AFTER INSTALLATION: **CONFIRM CORPORATE ACCOUNT**
 
 **REASON**  
 The application requires a final legitimacy check of your account before it starts for the first time.
@@ -69,7 +69,7 @@ Log into the Daley Chronicles website with a corporate account to unlock access 
 
 ---
 
-### ERROR MESSAGE DURING INSTALLATION: UNABLE TO CONTACT SERVERS
+### ERROR MESSAGE DURING INSTALLATION: **UNABLE TO CONTACT SERVERS**
 
 **REASON**  
 The application cannot process your request because it needs to consult the Daley Dose database.
