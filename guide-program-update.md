@@ -24,19 +24,35 @@ To update the Daley Dose application, do the following:
 - You need an active internet connection to complete the system update.  
 - The update functionality is available only for users with the roles of **Admin**, **Support**, and **Prescriber**.  
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### Error message: **Update Not Needed**  
-- **REASON:** The application is currently using the latest version.  
-- **SOLUTION:** The application does not need any updates.
+### ERROR MESSAGE: **UPDATE NOT NEEDED**
 
-### Error message: **Spectators Cannot Update**  
-- **REASON:** The user seeing this message has a **Spectator** role.  
-- **SOLUTION:** The application requires higher-ranked roles to enable the update functionality. See [**User Roles**](/daleydose/about-user-roles) for more information.
+**REASON**  
+The application is currently using the latest version.
 
-### Error message: **Unable to Contact Servers**  
-- **REASON:** The application cannot process your request because it needs to consult the Daley Dose database.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+**SOLUTION**  
+The application does not need any updates.
+
+---
+
+### ERROR MESSAGE: **SPECTATORS CANNOT UPDATE**
+
+**REASON**  
+The user seeing this message has a **Spectator** role.
+
+**SOLUTION**  
+The application requires higher-ranked roles to enable the update functionality. See [**User Roles**](/daleydose/about-user-roles) for more information.
+
+---
+
+### ERROR MESSAGE: **UNABLE TO CONTACT SERVERS**
+
+**REASON**  
+The application cannot process your request because it needs to consult the Daley Dose database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
 [![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
