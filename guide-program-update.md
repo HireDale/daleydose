@@ -26,8 +26,11 @@ To update the Daley Dose application, do the following:
 ## **NOTES**
 ---
 - When you attempt to send a prescription on an outdated version, the application displays the error message **Update Needed to Prescribe**.  
+
 - You need an active internet connection to complete the system update.  
+
 - The update functionality is available only for users with the roles of **Admin**, **Support**, and **Prescriber**.  
+
 
 ## **PROBLEMS ENCOUNTERED**
 ---
