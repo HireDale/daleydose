@@ -22,8 +22,10 @@ To view this window: **Prescription** tab > Under the medication entry you want 
 
 ## **NOTES**
 ---
-- The application prevents you from adding notes when the **Patient Name** fields are empty.
-- The application prevents you from adding notes when there are no medications added to the current prescription.
+- The application prevents you from adding notes when the **Patient Name** fields are empty.  
+
+- The application prevents you from adding notes when there are no medications added to the current prescription.  
+
 - You can add up to 5 notes per medication.
 
 ## **INTERFACE DETAILS**
@@ -47,16 +49,19 @@ The following table describes the buttons in the **Add Notes** window:
 
 | # | **BUTTON** | **DEFINITION** |
 |---|------------|----------------|
-| 1 | **ADD TO LIST** | Click to add the created note to the prescription.<br><br>**Notes:**<br>• You can add up to 25 words per note and 5 notes per medication.<br>• The application displays the error message **"Note Too Long"** when you attempt to add more than 25 words in a single note. |
+| 1 | **ADD TO LIST** | Click to add the created note to the prescription.<br><br>**Notes:**<br>• You can add up to 25 words per note and 5 notes per medication.<br>• The application displays the error message **Note Too Long** when you attempt to add more than 25 words in a single note. |
 | 2 | **EDIT** | Click to edit the selected note. |
 | 3 | **DELETE** | Click to delete the selected note. |
-| 4 | **CANCEL** | Click to close the **Add Notes** window without adding the currently entered information to the prescription.<br><br>**Note:** When you click this button, the application displays the confirmation message **"Are you sure you want to close this window without adding the notes?"** before closing. |
+| 4 | **CANCEL** | Click to close the **Add Notes** window without adding the currently entered information to the prescription.<br><br>**Note:** When you click this button, the application displays the confirmation message **Are you sure you want to close this window without adding the notes?** before closing. |
 | 5 | **OK** | Click to close the **Add Notes** window and add the currently entered information to the prescription. |
 
 ## **RELATED TOPICS**
 ---
-- You must have the **Prescriber** role to view this window. See [**User Roles**](/daleydose/about-user-roles) for more information.  
-- An **Administrator** or **Support** user can impose or remove a prescription restriction on a **Prescriber**. See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
+- You must have the **Prescriber** role to view this window.  
+  See [**User Roles**](/daleydose/about-user-roles) for more information.
+  
+- An **Administrator** or **Support** user can impose or remove a prescription restriction on a **Prescriber**.  
+  See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
 
 ## **SEE ALSO**
 ---
