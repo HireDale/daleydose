@@ -14,8 +14,11 @@ To view this window: **Prescription** tab > **Add Medication** (green **Plus**)
 ## **NOTES**
 ---
 - Your device must be connected to the internet to add medications. The Daley Dose database cross‑checks the entered patient’s diagnoses with the medications you are allowed to prescribe.  
+
 - The application prevents you from adding medication when the **Patient Name** fields are empty.  
+
 - You can add up to 5 medications per prescription.  
+
 - The application auto‑completes generic and brand name suggestions for each medication by default. You can permanently turn off this feature in the options.
 
 ## **INTERFACE DETAILS**
@@ -49,8 +52,13 @@ The following table describes the buttons available in the **Add Medication** wi
 
 ## **RELATED TOPICS**
 ---
-- You must have the **Prescriber** role to view this window. See [**User Roles**](/daleydose/about-user-roles) for more information.  
-- An **Administrator** or **Support** user can impose or remove a **Prescription Restriction** on a **Prescriber**. See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
+- You must have the **Prescriber** role to view this window. 
+
+  See [**User Roles**](/daleydose/about-user-roles) for more information.  
+
+- An **Administrator** or **Support** user can impose or remove a **Prescription Restriction** on a **Prescriber**. 
+
+  See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
 
 ## **SEE ALSO**
 ---
