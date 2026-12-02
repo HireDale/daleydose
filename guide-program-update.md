@@ -53,7 +53,9 @@ The application does not need any updates.
 The user seeing this message has a **Spectator** role.
 
 **SOLUTION**  
-The application requires higher-ranked roles to enable the update functionality. See [**User Roles**](/daleydose/about-user-roles) for more information.
+The application requires higher-ranked roles to enable the update functionality.  
+
+See [**User Roles**](/daleydose/about-user-roles) for more information.
 
 ---
 
