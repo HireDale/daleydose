@@ -42,23 +42,46 @@ To add an alternative option to a medication entry in the current prescription, 
 
 - The application disables the **OK** button when at least one of the following fields is empty: **Generic Name**, **Dose**, or **Amount**.
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**  
+## **PROBLEMS ENCOUNTERED**
 ---
-### The application prevents you from selecting the **Add Alternative** button  
-- **REASON:** The prescription is currently empty, or you have not selected which medication to create an alternative option for.  
-- **SOLUTION:** Ensure that you have selected a medication in the **Home** window and try again.
 
-### Error message when entering alternative medication name: **Identical Medication**  
-- **REASON:** The alternative medication name you entered is the same as the original.  
-- **SOLUTION:** Ensure that the alternative medication you enter is different from the original.
-  
-### Error message when entering medication name: **Medication Unknown**  
-- **REASON:** The medication name you are trying to add does not exist in the Daley Database.  
-- **SOLUTION:** Ensure that the generic or brand name is correct. With the auto-complete feature, make sure at least the first 3 letters of the medication are correct.
+### THE APPLICATION PREVENTS YOU FROM CLICKING THE **ADD ALTERNATIVE** BUTTON
 
-### Error message: **Unable to Contact Servers**  
-- **REASON:** The application cannot process your request because it needs to consult the Daley Database.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+**REASON**  
+The prescription is currently empty, or you have not selected which medication to create an alternative option for.
+
+**SOLUTION**  
+Ensure that you have selected a medication in the **Home** window and try again.
+
+---
+
+### ERROR MESSAGE WHEN ENTERING ALTERNATIVE MEDICATION NAME: **IDENTICAL MEDICATION**
+
+**REASON**  
+The alternative medication name you entered is the same as the original.
+
+**SOLUTION**  
+Ensure that the alternative medication you enter is different from the original.
+
+---
+
+### ERROR MESSAGE WHEN ENTERING MEDICATION NAME: **MEDICATION UNKNOWN**
+
+**REASON**  
+The medication name you are trying to add does not exist in the Daley Database.
+
+**SOLUTION**  
+Ensure that the generic or brand name is correct. With the auto-complete feature, make sure at least the first 3 letters of the medication are correct.
+
+---
+
+### ERROR MESSAGE: **UNABLE TO CONTACT SERVERS**
+
+**REASON**  
+The application cannot process your request because it needs to consult the Daley Database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
 ## **SEE ALSO**
 ---
