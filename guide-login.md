@@ -55,7 +55,7 @@ To sign up as a single practitioner:
 
 6. Confirm and provide your payment to complete the process.  
 
-After payment, the website emails you a unique username and a temporary password. You can then log into the Daley Dose application.
+   After payment, the website emails you a unique username and a temporary password. You can then log into the Daley Dose application.
 
 ### **SIGN UP PROCESS (HEALTH CARE GROUP)**
 
