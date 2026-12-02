@@ -1,6 +1,6 @@
 ---
-title: ""
-description: "Daley Dose - Digitize Prescription"
+title: "Daley Dose - Digitize Prescription"
+description: ""
 layout: default
 ---
 
