@@ -22,9 +22,13 @@ To manage notes for a medication, follow these steps:
 3. To edit or delete an existing note, select the note to reopen its **Add Notes** window.
 
 ## **NOTES**
-- The application disables the **Add Notes** button when no medications are currently added to the prescription.
-- You can write up to 25 words per note.
-- Deleted notes cannot be restored.
+---
+
+- The application disables the **Add Notes** button when no medications are currently added to the prescription.  
+
+- You can write up to 25 words per note.  
+
+- Deleted notes cannot be restored. 
 
 ## **DELETE MODE**
 ---
@@ -33,10 +37,15 @@ To manage notes for a medication, follow these steps:
 To delete a note directly from the **Prescription** tab, follow these steps:
 
 1. In the **Action Sidebar**, click **Delete**.  
+
 2. The application enables **Delete Mode** and displays checkboxes next to existing entries.  
+
 3. Select the checkboxes for the entries you want to delete.
-4. When finished, select **Yes**.  
+
+4. When finished, click **Yes**.  
+
 5. The application displays the confirmation message **Are you sure you want to delete these from the prescription?** before removing the medication from the list.  
+
 6. Click the **Delete** button again to close **Delete Mode**.
 
 ![Daley Dose user interface delete mode](/assets/images/daley-dose-home-window-tab-1-delete.png)
@@ -44,23 +53,40 @@ To delete a note directly from the **Prescription** tab, follow these steps:
 ## **NOTES**
 ---
 - Deleting a medication entry also deletes any note attached to it.  
+
 - Leaving all checkboxes cleared and selecting the **Delete** button closes **Delete Mode** without removing anything.
 
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### The application prevents you from selecting the **Add Notes** button  
-- **REASON:** The current prescription has no medication listed.  
-- **SOLUTION:** Ensure that you have at least one medication listed in the current prescription.
+### THE APPLICATION PREVENTS YOU FROM CLICKING THE **ADD NOTES** BUTTON
 
-### Error message: **Note Too Long**  
-- **REASON:** The current note has over 25 words and cannot be processed.  
-- **SOLUTION:** Ensure that the note stays under 25 words.
+**REASON**  
+The current prescription has no medication listed.
 
-### Error message: **Unable to Contact Servers**  
-- **REASON:** The application cannot process your request because it needs to consult the Daley Database.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+**SOLUTION**  
+Ensure that you have at least one medication listed in the current prescription.
+
+---
+
+### ERROR MESSAGE: **NOTE TOO LONG**
+
+**REASON**  
+The current note has over 25 words and cannot be processed.
+
+**SOLUTION**  
+Ensure that the note stays under 25 words.
+
+---
+
+### ERROR MESSAGE: **UNABLE TO CONTACT SERVERS**
+
+**REASON**  
+The application cannot process your request because it needs to consult the Daley Database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
 
 ## **SEE ALSO**
