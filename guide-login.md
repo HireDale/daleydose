@@ -86,6 +86,7 @@ Once created, the website sends bulk login credentials to your company’s IT de
 To log into the Daley Dose application:
 
 1. In the **Login** screen, enter your assigned username and password.  
+
    - Individual practitioners receive login details via email after subscription purchase.  
    - Group practitioners receive login details from their IT department.  
    
