@@ -9,13 +9,16 @@ layout: default
 
 In the **Home** window, you can create medical prescriptions for your patients. Each prescription can include up to 5 medications. You can also scan physical prescriptions and convert them into a digital version.
 
-- To create a new prescription, click **Create New** in the **Action Sidebar**.
-- To open a previously saved prescription drafts, click **Open Saved Records**.
+- To create a new prescription, click **Create New** in the **Action Sidebar**.  
+
+- To open a previously saved prescription drafts, click **Open Saved Records**.  
+
 - By default, after logging into the application, the **Home** window loads the last saved instance of a previous prescription draft (if any), enabling you to continue where you left off. You can disable this feature in the options.
 
 ## **NOTES**
 ---
 - Access to the **Daley Dose** application requires an active subscription.  
+
 - Your device must be connected to the internet to send digital prescriptions.
 
 ## **INTERFACE DETAILS**
@@ -172,8 +175,11 @@ The following table describes the three tabs available in the **Work Area**:
 
 ## **RELATED TOPICS**
 ---
-- You must have a **Prescriber** role to create prescriptions. See [**User Roles**](/daleydose/about-user-roles) for more information.  
-- An **Administrator** or **Support** user can impose or remove a prescription restriction on a **Prescriber**. See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.  
+- You must have a **Prescriber** role to create prescriptions.  
+  See [**User Roles**](/daleydose/about-user-roles) for more information.  
+  
+- An **Administrator** or **Support** user can impose or remove a prescription restriction on a **Prescriber**.  
+  See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.  
 
 ## **SEE ALSO**
 ---
