@@ -29,23 +29,45 @@ To install the Daley Dose mobile companion app, do the following:
 
 ![User Interface mobile](/assets/images/daley-dose-home-window-mobile.png)
 
-## **PROBLEMS YOU MIGHT ENCOUNTER** 
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### Unable to find the Daley Dose app on the store  
-- **REASON:** The search function on your device failed to find the app due to connection issues.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+### UNABLE TO FIND THE DALEY DOSE APP ON THE STORE
 
-### Error message during installation: **Not Enough Space**  
-- **REASON:** The mobile device needs at least 10 GB of free space to complete the process.  
-- **SOLUTION:** Ensure that the phone has enough storage space to install the application.
+**REASON**  
+The search function on your device failed to find the app due to connection issues.
 
-### Error message during installation: **Incompatible Model**  
-- **REASON:** Your phone is outdated and will be unable to process the application’s tasks properly.  
-- **SOLUTION:** The Daley Dose mobile app cannot be installed on your phone.
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
-### Error message after installation: **Confirm Corporate Account**  
-- **REASON:** The application requires a final legitimacy check of your account before it starts for the first time.  
-- **SOLUTION:** Log into the Daley Dose website with a corporate account to unlock access to the application.
+---
+
+### ERROR MESSAGE DURING INSTALLATION: NOT ENOUGH SPACE
+
+**REASON**  
+The mobile device needs at least 10 GB of free space to complete the process.
+
+**SOLUTION**  
+Ensure that the phone has enough storage space to install the application.
+
+---
+
+### ERROR MESSAGE DURING INSTALLATION: INCOMPATIBLE MODEL
+
+**REASON**  
+Your phone is outdated and will be unable to process the application’s tasks properly.
+
+**SOLUTION**  
+The Daley Dose mobile app cannot be installed on your phone.
+
+---
+
+### ERROR MESSAGE AFTER INSTALLATION: CONFIRM CORPORATE ACCOUNT
+
+**REASON**  
+The application requires a final legitimacy check of your account before it starts for the first time.
+
+**SOLUTION**  
+Log into the Daley Dose website with a corporate account to unlock access to the application.
 
 [![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
