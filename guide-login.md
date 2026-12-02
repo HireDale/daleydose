@@ -25,7 +25,7 @@ To log into the application using Spectator Mode:
 
 3. Click **Continue** on the confirmation dialog box.
 
-**NOTES**  
+### **NOTES**  
 - Spectator Mode disables all prescription features and most of the user interface.  
 - The main purpose of this mode is to allow potential customers to view the application before purchasing a subscription or license.  
 
@@ -98,7 +98,7 @@ To log into the Daley Dose application:
 
 4. After a successful login, the application opens the **Home** window.  
 
-**NOTES**  
+### **NOTES**  
 - Depending on your account or company’s security setup, the application may require additional checks after selecting **Log In**.  
 - Additional checks can include fingerprint ID, PIN code, pattern lock, security questions, mobile/app/email authentication, or GPS verification.  
 - By default, the application loads the most recent saved prescription. You can disable this in the options.  
