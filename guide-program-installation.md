@@ -46,19 +46,35 @@ To install the Daley Dose application, do the following:
 - For best results, a 4080 graphics card or higher is recommended to help manage the workload.  
 - While the application is running on your computer, you may notice increased processing activity. This is normal and expected, especially during prolonged use.  
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### Error message before installation: **Corrupted Installer**  
-- **REASON:** The installer you acquired encountered problems during the download process.  
-- **SOLUTION:** Download the Daley Dose installer again from the official website sources.
+### ERROR MESSAGE BEFORE INSTALLATION: CORRUPTED INSTALLER
 
-### Error message after installation: **Confirm Corporate Account**  
-- **REASON:** The application requires a final legitimacy check of your account before it starts for the first time.  
-- **SOLUTION:** Log into the Daley Chronicles website with a corporate account to unlock access to the application.
+**REASON**  
+The installer you acquired encountered problems during the download process.
 
-### Error message during installation: **Unable to Contact Servers**  
-- **REASON:** The application cannot process your request because it needs to consult the Daley Dose database.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+**SOLUTION**  
+Download the Daley Dose installer again from the official website sources.
+
+---
+
+### ERROR MESSAGE AFTER INSTALLATION: CONFIRM CORPORATE ACCOUNT
+
+**REASON**  
+The application requires a final legitimacy check of your account before it starts for the first time.
+
+**SOLUTION**  
+Log into the Daley Chronicles website with a corporate account to unlock access to the application.
+
+---
+
+### ERROR MESSAGE DURING INSTALLATION: UNABLE TO CONTACT SERVERS
+
+**REASON**  
+The application cannot process your request because it needs to consult the Daley Dose database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
 [![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
