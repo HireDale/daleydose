@@ -42,7 +42,7 @@ Ensure that the internet connection remains consistent throughout the process an
 
 ---
 
-### ERROR MESSAGE DURING INSTALLATION: NOT ENOUGH SPACE
+### ERROR MESSAGE DURING INSTALLATION: **NOT ENOUGH SPACE**
 
 **REASON**  
 The mobile device needs at least 10 GB of free space to complete the process.
@@ -52,7 +52,7 @@ Ensure that the phone has enough storage space to install the application.
 
 ---
 
-### ERROR MESSAGE DURING INSTALLATION: INCOMPATIBLE MODEL
+### ERROR MESSAGE DURING INSTALLATION: **INCOMPATIBLE MODEL**
 
 **REASON**  
 Your phone is outdated and will be unable to process the application’s tasks properly.
@@ -62,7 +62,7 @@ The Daley Dose mobile app cannot be installed on your phone.
 
 ---
 
-### ERROR MESSAGE AFTER INSTALLATION: CONFIRM CORPORATE ACCOUNT
+### ERROR MESSAGE AFTER INSTALLATION: **CONFIRM CORPORATE ACCOUNT**
 
 **REASON**  
 The application requires a final legitimacy check of your account before it starts for the first time.
