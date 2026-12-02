@@ -27,6 +27,7 @@ To log into the application using Spectator Mode:
 
 ### **NOTES**  
 - Spectator Mode disables all prescription features and most of the user interface.  
+
 - The main purpose of this mode is to allow potential customers to view the application before purchasing a subscription or license.  
 
 ![Spectator Mode](/assets/images/daley-dose-spectator-mode.png)
@@ -73,6 +74,7 @@ To sign up for a corporate setup:
 4. The representative will guide you through the sign‑up process.  
 
 After selecting a subscription plan and finalizing payment, your company must wait for account setup:  
+
 - About 1 week for triple‑digit accounts.  
 - At least 1 month for accounts exceeding 1,000.  
 
@@ -100,9 +102,13 @@ To log into the Daley Dose application:
 
 ### **NOTES**  
 - Depending on your account or company’s security setup, the application may require additional checks after selecting **Log In**.  
+
 - Additional checks can include fingerprint ID, PIN code, pattern lock, security questions, mobile/app/email authentication, or GPS verification.  
+
 - By default, the application loads the most recent saved prescription. You can disable this in the options.  
+
 - After your first login, you must change the temporary password and enable additional protective measures.  
+
 - Additional login checks for corporate accounts are controlled by the IT department, which may limit available options.  
 
 [![DaleyDose Banner](/assets/images/hiredale-daleydose-banner.png)](https://hiredale.com/daleydose)
