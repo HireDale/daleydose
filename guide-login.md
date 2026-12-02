@@ -87,12 +87,8 @@ To log into the Daley Dose application:
 
 1. In the **Login** screen, enter your assigned username and password.  
 
-<!-- -->
-
    - Individual practitioners receive login details via email after subscription purchase.  
    - Group practitioners receive login details from their IT department.  
-   
-<!-- -->   
 
 2. Click the **Question Mark** buttons beside the **Username** or **Password** fields to view hints or notes. You can customize these hints in the options.  
 
