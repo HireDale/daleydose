@@ -53,6 +53,7 @@ The following table describes the buttons available in the **Add Alternative** w
 ## **RELATED TOPICS**
 ---
 - You must have the **Prescriber** role to view this window. See [**User Roles**](/daleydose/about-user-roles) for more information.  
+
 - An **Administrator** or **Support** user can impose or remove a prescription restriction on a **Prescriber**. See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
 
 ## **SEE ALSO**
