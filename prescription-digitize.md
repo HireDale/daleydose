@@ -43,7 +43,7 @@ To digitize a handwritten prescription, do the following:
 ---
    - Generating a new prescription based on a scanned physical copy erases all current work loaded in the **Prescription** tab. Make sure to **Send**, **Save**, or **Print** any ongoing prescriptions before you continue.  
    
-   - If there are items in the current prescription, the application displays the confirmation message **Are you sure you want to erase the current prescription?** The application erases all populated fields when you select **Yes**.  
+   - If there are items in the current prescription, the application displays the confirmation message **Are you sure you want to erase the current prescription?** The application erases all populated fields when you click **Yes**.  
    
    - The application only displays the **Scan Physical Copy** button in the desktop version when your computer has a confirmed connected webcam.  
    
