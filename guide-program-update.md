@@ -13,6 +13,7 @@ To use most of the Daley Dose application's features, you must have the latest v
 To update the Daley Dose application, do the following:
 
 1. **Check the application’s version number** in the **Home** window.  
+
     To view more information about the application’s version, click the **Daley Dose** title at the top-left corner.  
 
 2. Proceed to the next step only if the current version is below **1.5**.   
