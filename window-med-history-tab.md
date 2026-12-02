@@ -18,13 +18,16 @@ The **Med History** tab is one of three tabs featured in the **Work Area** of th
 
 ## **NOTES**
 ---
-- The **Action Sidebar** retracts to a more minimal pane to provide additional space for the **Consultations** panel.
+- The **Action Sidebar** retracts to a more minimal pane to provide additional space for the **Consultations** panel.  
+
 - The information in the **Med History** tab is read-only.
 
 ## **LIMITATIONS**
 ---
-- Medical records older than the year 2000 must be manually digitized by their originating hospitals, clinics, or institutions before they can appear in the **Med History** tab.
-- Legal restrictions may prevent certain records from being displayed. For example, sealed court records or privacy-related exclusions may limit visibility.
+- Medical records older than the year 2000 must be manually digitized by their originating hospitals, clinics, or institutions before they can appear in the **Med History** tab.  
+
+- Legal restrictions may prevent certain records from being displayed. For example, sealed court records or privacy-related exclusions may limit visibility.  
+
 - Because the **Med History** tab syncs with the database each time you view it, the application requires an internet connection to use this functionality. The loading time of the information also depends on the current internet speed.
 
 ## **SEE ALSO**
