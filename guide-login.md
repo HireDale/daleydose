@@ -62,7 +62,7 @@ To create accounts for a hospital, company, or team of practitioners, you must c
 
 To sign up for a corporate setup:
 
-1. Go to the **Daley Dose **website.  
+1. Go to the **Daley Dose** website.  
 
 2. Click the **Corporate** button to display the **Corporate Account Creation** page.  
 
