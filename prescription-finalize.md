@@ -11,7 +11,9 @@ layout: default
 The process to create a prescription is as follows:  
 
 1. Finalize the prescription and lock the details in place.  
+
 2. Add your medical credentials as proof that the prescription is valid.  
+
 3. Print a local copy or send the prescription online as a digital message to pharmacies.
 
 ![Finalize buttons](/assets/images/daley-dose-home-window-parts-finalize.png)
@@ -38,8 +40,10 @@ To add a medical signature, click **Medical Signature** in a finalized prescript
 ### **NOTES**
 ---
 
-- This is a required field for finalization.
-- You must have a medical signature template saved in your profile to use this functionality.
+- This is a required field for finalization.  
+
+- You must have a medical signature template saved in your profile to use this functionality.  
+
 - The application uses information saved in your profile when adding the medical signature. Update this regularly to prevent outdated information from being added to prescriptions.
 
 ![Daley Dose Signature](/assets/images/daley-dose-profile-signature.png)
@@ -58,7 +62,8 @@ See the [**How to add alternatives to medication entries**](/daleydose/prescript
 ### **NOTES**
 ---
 
-- This option is available only on devices with a confirmed connection to a printer.
+- This option is available only on devices with a confirmed connection to a printer.  
+
 - This feature is not available on the Daley Dose mobile app.
 
 ![Prescription Sample](/assets/images/daley-dose-home-window-printed.png)
@@ -72,26 +77,46 @@ This option is ideal for remote consultations. Patients can walk into an affilia
 
 ### **NOTES**
 ---
-- The application displays the confirmation message **Finalize and send out this prescription?** before sending.
+- The application displays the confirmation message **Finalize and send out this prescription?** before sending.  
+
 - Your device must be connected to the internet to use this option.
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### The application prevents you from selecting the **Add Medical Signature** button
-- **REASON:** The application does not have your saved digital signature.
-- **SOLUTION:** Complete the **Medical Signature** section in the settings.
+### THE APPLICATION PREVENTS YOU FROM CLICKING THE **ADD MEDICAL SIGNATURE** BUTTON
 
-### The application prevents you from selecting the **Send Online** button
-- **REASON 1:** The application does not have access to the internet.
-- **SOLUTION 1:** Ensure your device is connected to the internet.
+**REASON**  
+The application does not have your saved digital signature.
 
-- **REASON 2:** The application is still checking the Daley Dose Database for confirmation.
-- **SOLUTION 2:** Wait a few minutes and try again. The application must confirm the patient name, diagnosis, and prescribed medications before finalizing.
+**SOLUTION**  
+Complete the **Medical Signature** section in the settings.
 
-### Error message: **Unable to Contact Servers**
-- **REASON:** The application cannot process your request because it needs to consult the Daley Dose Database.
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process and try again.
+---
+
+### THE APPLICATION PREVENTS YOU FROM CLICKING THE **SEND ONLINE** BUTTON
+
+**REASON 1**  
+The application does not have access to the internet.
+
+**SOLUTION 1**  
+Ensure your device is connected to the internet.
+
+**REASON 2**  
+The application is still checking the Daley Dose Database for confirmation.
+
+**SOLUTION 2**  
+Wait a few minutes and try again. The application must confirm the patient name, diagnosis, and prescribed medications before finalizing.
+
+---
+
+### ERROR MESSAGE: **UNABLE TO CONTACT SERVERS**
+
+**REASON**  
+The application cannot process your request because it needs to consult the Daley Dose Database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process and try again.
 
 ## **SEE ALSO**
 ---
