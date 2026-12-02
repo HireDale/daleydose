@@ -23,14 +23,17 @@ The **Drug History** tab is one of three tabs featured in the **Work Area**, alo
 
 ## **NOTES**
 ---
-- The **Action Sidebar** retracts to a more minimal pane to provide additional space for the **Drug Entries** panel.
+- The **Action Sidebar** retracts to a more minimal pane to provide additional space for the **Drug Entries** panel.  
+
 - The information in the **Drug History** tab is read-only.
 
 ## **LIMITATIONS**
 ---
 
-- Prescription records older than the year 2000 must be manually digitized by their originating hospitals, clinics, or institutions before they can appear in the **Drug History** tab.
-- Legal restrictions may prevent certain records from being displayed. For example, sealed court records or privacy-related exclusions may limit visibility.
+- Prescription records older than the year 2000 must be manually digitized by their originating hospitals, clinics, or institutions before they can appear in the **Drug History** tab.  
+
+- Legal restrictions may prevent certain records from being displayed. For example, sealed court records or privacy-related exclusions may limit visibility.  
+
 - Because the **Drug History** tab syncs with the database each time you view it, the application requires an internet connection to use this functionality. Loading time depends on your current internet speed.
 
 ## **SEE ALSO**
