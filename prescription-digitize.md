@@ -27,7 +27,7 @@ To digitize a handwritten prescription, do the following:
 
    The application scans the handwritten prescription using your computer or phone’s camera to create a digital version of the prescription’s contents.
 
-5. (Optional) Select **Reset** to delete the current image and redo the process.
+5. (Optional) Click **Reset** to delete the current image and redo the process.
 
 6. Wait for the scan to complete.
 
