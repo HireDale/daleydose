@@ -13,12 +13,15 @@ The Daley Dose desktop app enables you to scan handwritten prescriptions and wri
 To install the Daley Dose application, do the following:
 
 1. Download the **Daley Dose** installer.  
+
    Go to the Daley Dose official website and download the Daley Dose installation file.
 
 2. Open the **DaleyDose.exe** installer.  
+
    Locate the downloaded file and double‑click to start installation.  
 
 3. Follow the installation prompts.  
+
    The installation wizard guides you through the setup process.  
 
 4. Click **Continue**.  
@@ -28,6 +31,7 @@ To install the Daley Dose application, do the following:
 6. Click **Next**.  
 
 7. Select the installation location for the Daley Dose software.  
+
    It is recommended that you do not change the installation location unless specified otherwise by your company’s tech support.  
 
 8. Click **Next** to start installation.  
@@ -35,6 +39,7 @@ To install the Daley Dose application, do the following:
 9. Click **Install** to start the installation process, and then **Finish** once the progress bar reaches **100%**.  
 
 10. Once installed, open the Daley Dose application from your **Start Menu** or its desktop shortcut.  
+
     See the [**Sign Up and Login Guide**](/daleydose/guide-login) for more information.
 
 ![User Interface login screen](/assets/images/daley-dose-home-window-login.png)
