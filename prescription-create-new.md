@@ -49,27 +49,50 @@ To create a new prescription, do the following:
 
 ## **NOTES**
 ---
--  The application prevents adding medications and notes when the **Patient Name** fields are empty.
+-  The application prevents adding medications and notes when the **Patient Name** fields are empty.  
+
 -  The application displays dates in [MM/DD/YYYY] format.
 
-## **PROBLEMS YOU MIGHT ENCOUNTER**
+## **PROBLEMS ENCOUNTERED**
 ---
 
-### No response when selecting the **Create New** button  
-- **REASON:** Only users with the **Prescriber** role can create prescriptions.  
-- **SOLUTION:** Check whether you have the correct role. To request a role change, contact **Support** or an **Administrator**.
+### NO RESPONSE WHEN CLICKING THE **CREATE NEW** BUTTON
 
-### Error message when entering a patient’s name: **Patient Unrecognized**  
-- **REASON:** The application does not recognize the name entered in the **Patient Name** fields.  
-- **SOLUTION:** Ensure that the patient’s profile on the **Daley Dose** website is up to date. The application requires a matching patient profile before you can prescribe medication.
+**REASON**  
+Only users with the **Prescriber** role can create prescriptions.
 
-### Error message when entering a date: **Unable to Time Travel**  
-- **REASON:** The entered date is set before today’s date.  
-- **SOLUTION:** Ensure that the entered prescription date or refill date is not set before today’s date.
+**SOLUTION**  
+Check whether you have the correct role. To request a role change, contact **Support** or an **Administrator**.
 
-### Error message while working: **Unable to Contact Servers**  
-- **REASON:** The application cannot process your request because it needs to consult the **Daley Dose** database.  
-- **SOLUTION:** Ensure that the internet connection remains consistent throughout the process, then try again.
+---
+
+### ERROR MESSAGE WHEN ENTERING A PATIENT’S NAME: **PATIENT UNRECOGNIZED**
+
+**REASON**  
+The application does not recognize the name entered in the **Patient Name** fields.
+
+**SOLUTION**  
+Ensure that the patient’s profile on the **Daley Dose** website is up to date. The application requires a matching patient profile before you can prescribe medication.
+
+---
+
+### ERROR MESSAGE WHEN ENTERING A DATE: **UNABLE TO TIME TRAVEL**
+
+**REASON**  
+The entered date is set before today’s date.
+
+**SOLUTION**  
+Ensure that the entered prescription date or refill date is not set before today’s date.
+
+---
+
+### ERROR MESSAGE WHILE WORKING: **UNABLE TO CONTACT SERVERS**
+
+**REASON**  
+The application cannot process your request because it needs to consult the **Daley Dose** database.
+
+**SOLUTION**  
+Ensure that the internet connection remains consistent throughout the process, then try again.
 
 ## **SEE ALSO**
 ---
