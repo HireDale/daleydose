@@ -52,10 +52,10 @@ The following table describes the buttons available in the **Add Medication** wi
 
 ## **RELATED TOPICS**
 ---
-- You must have the **Prescriber** role to view this window. 
+- You must have the **Prescriber** role to view this window.  
   See [**User Roles**](/daleydose/about-user-roles) for more information.  
 
-- An **Administrator** or **Support** user can impose or remove a **Prescription Restriction** on a **Prescriber**. 
+- An **Administrator** or **Support** user can impose or remove a **Prescription Restriction** on a **Prescriber**.  
   See [**Prescription Restrictions**](/daleydose/about-prescription-restrictions) for more information.
 
 ## **SEE ALSO**
